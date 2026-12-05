@@ -14,13 +14,7 @@ website:
         href: assets/helenpeng_CV.pdf
         target: blank
       - text: Projects
-        menu:
-          - text: Masters
-            href: masters_project.qmd
-          - text: Undergraduate
-            href: undergrad_projects.qmd
-      - text: Dashboard
-        href: dashboard.html
+        href: undergrad_projects.qmd
     right: 
       - icon: github
         href: https://www.github.com/helenpeng04
