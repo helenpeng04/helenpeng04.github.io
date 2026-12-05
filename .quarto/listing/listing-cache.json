@@ -1,10 +1,7 @@
 {
   "listingMap": {
-    "masters_project.qmd": [
-      "projects/masters"
-    ],
-    "undergrad_projects.qmd": [
-      "projects/undergrad"
+    "projects.qmd": [
+      "projects"
     ]
   }
 }

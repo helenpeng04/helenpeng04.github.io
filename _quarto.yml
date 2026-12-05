@@ -10,8 +10,8 @@ website:
         href: index.qmd
       - text: Bookshelf
         href: bookshelf.qmd
-      - text: CV
-        href: assets/helenpeng_CV.pdf
+      - text: Resume
+        href: assets/helenpeng_resume.pdf
         target: blank
       - text: Projects
         href: projects.qmd
