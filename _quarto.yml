@@ -14,7 +14,7 @@ website:
         href: assets/helenpeng_CV.pdf
         target: blank
       - text: Projects
-        href: undergrad_projects.qmd
+        href: projects.qmd
     right: 
       - icon: github
         href: https://www.github.com/helenpeng04
